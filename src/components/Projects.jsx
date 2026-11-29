@@ -24,7 +24,7 @@ const featured = [
     subtitle: 'Northstar Services · Independent BA case study · started October 2026',
     status: 'MVP V1 verified in development',
     summary:
-      'An independent Business Analysis case study for fictional Northstar Services. Fourteen artefacts trace enquiry ownership and customer-data requirements through process analysis, synthetic SQL checks and a working Salesforce Sales Enquiry demonstration. I tested three filtered views, representative assignment and the New-to-Contacted rule on six synthetic records. I also mapped website enquiry fields and ran two Postman mock checks covering a complete enquiry and a missing email. I then designed the proposed Salesforce handoff, including what the website should show when a save succeeds or fails. I sent a fictional enquiry from Postman to Salesforce and verified all four saved values on ENQ-0007. A second submission used a misspelled field name. I checked all seven saved records to confirm the rejection and verify the earlier enquiry remained intact. I also checked the customer-facing failure message on a separate practice form. I defined when Sales should link an enquiry to a customer or hold it for review. Live website integration, customer-link implementation and separate-account permissions remain open.',
+      'An independent Business Analysis case study for fictional Northstar Services. Fifteen artefacts trace enquiry ownership and customer-data requirements through process analysis, synthetic SQL checks and a working Salesforce Sales Enquiry demonstration. I tested three filtered views, representative assignment and the New-to-Contacted rule on six synthetic records. I also mapped website enquiry fields and ran two Postman mock checks covering a complete enquiry and a missing email. I then designed the proposed Salesforce handoff, including what the website should show when a save succeeds or fails. I sent a fictional enquiry from Postman to Salesforce and verified all four saved values on ENQ-0007. A second submission used a misspelled field name. I checked all seven saved records to confirm the rejection and verify the earlier enquiry remained intact. I also checked the customer-facing failure message on a separate practice form. I configured an optional Customer lookup and verified that Sales could find each confirmed enquiry on the correct Contact record. I also saved a phone enquiry while the caller’s identity was uncertain. Live website integration and separate-account permission checks remain open.',
     stages: [
       { name: 'Discovery & process foundation', state: 'done' },
       { name: 'Requirements engineering', state: 'done' },      
@@ -34,6 +34,7 @@ const featured = [
 { name: 'Website enquiry mock checks', state: 'done' },
 { name: 'Website-to-Salesforce design', state: 'done' },
 { name: 'Salesforce API save and rejection verified', state: 'done' },
+{ name: 'Customer links verified in Salesforce', state: 'done' },
 { name: 'Multi-user testing & integrations', state: 'planned' },
     ],
     tools: [
@@ -67,6 +68,7 @@ const featured = [
 'Website Intake Field Mapping',
 'CRM Integration Design',
     ],
+    latestArtefact: 'https://darbari-v.github.io/northstar-customer-360/15-customer-link-verification.html',
     link: 'https://darbari-v.github.io/northstar-customer-360/',
     source: 'https://github.com/Darbari-V/northstar-customer-360',
   },
@@ -169,6 +171,11 @@ function Projects(){
                             <a className="btn btn-primary" href={f.link} target="_blank" rel="noreferrer">
                                 Read the case study <span aria-hidden="true">↗</span>
                             </a>
+                            {f.latestArtefact && (
+                                <a className="btn btn-secondary" href={f.latestArtefact} target="_blank" rel="noreferrer">
+                                    Read Artefact 015 <span aria-hidden="true">↗</span>
+                                </a>
+                            )}
                             <a className="btn btn-secondary" href={f.source} target="_blank" rel="noreferrer">
                                 Source on GitHub <span aria-hidden="true">↗</span>
                             </a>
