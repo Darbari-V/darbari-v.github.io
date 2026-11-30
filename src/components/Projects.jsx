@@ -24,7 +24,7 @@ const featured = [
     subtitle: 'Northstar Services · Independent BA case study · started October 2026',
     status: 'MVP V1 verified in development',
     summary:
-      'Northstar Services is a fictional business whose sales enquiries arrive through several channels, making it hard to see who owns a request or what a customer has asked for before. I mapped the enquiry process, defined ownership and customer-data requirements, checked sample data with SQL, and built a working Salesforce demo. Using Postman, I verified that Salesforce saved a valid enquiry and rejected an incorrectly mapped one. I also tested how sales can group repeat enquiries under one customer and keep a new request when the caller’s identity is uncertain. The case study includes 15 artefacts. Live website integration and separate-user permission testing are planned.',
+      'Northstar Services is a fictional business whose sales enquiries arrive through several channels, making it hard to see who owns a request or what a customer has asked for before. I mapped the enquiry process, defined ownership and customer-data requirements, checked sample data with SQL, and built a working Salesforce demo. Using Postman, I verified that Salesforce saved a valid enquiry and rejected an incorrectly mapped one. I also tested how sales can group repeat enquiries under one customer and keep a new request when the caller’s identity is uncertain. Across 16 artefacts, the latest test follows a local form submission into Salesforce. I matched its receipt to ENQ-0011 and verified that a browser resend and a rejected submission each left the record count unchanged. Public deployment and separate-user permission testing are planned.',
     stages: [
       { name: 'Discovery & process foundation', state: 'done' },
       { name: 'Requirements engineering', state: 'done' },      
@@ -35,6 +35,7 @@ const featured = [
 { name: 'Website-to-Salesforce design', state: 'done' },
 { name: 'Salesforce API save and rejection verified', state: 'done' },
 { name: 'Customer links verified in Salesforce', state: 'done' },
+{ name: 'Local form to Salesforce verified', state: 'done' },
 { name: 'Multi-user testing & integrations', state: 'planned' },
     ],
     tools: [
@@ -68,7 +69,7 @@ const featured = [
 'Website-to-Salesforce Field Mapping',
 'CRM Integration Design',
     ],
-    latestArtefact: 'https://darbari-v.github.io/northstar-customer-360/15-customer-link-verification.html',
+    latestArtefact: 'https://darbari-v.github.io/northstar-customer-360/16-local-form-salesforce-verification.html',
     link: 'https://darbari-v.github.io/northstar-customer-360/',
     source: 'https://github.com/Darbari-V/northstar-customer-360',
   },
@@ -173,7 +174,7 @@ function Projects(){
                             </a>
                             {f.latestArtefact && (
                                 <a className="btn btn-secondary" href={f.latestArtefact} target="_blank" rel="noreferrer">
-                                    Read Artefact 015 <span aria-hidden="true">↗</span>
+                                    Read Artefact 016 <span aria-hidden="true">↗</span>
                                 </a>
                             )}
                             <a className="btn btn-secondary" href={f.source} target="_blank" rel="noreferrer">
