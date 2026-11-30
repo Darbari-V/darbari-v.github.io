@@ -24,7 +24,7 @@ const featured = [
     subtitle: 'Northstar Services · Independent BA case study · started October 2026',
     status: 'MVP V1 verified in development',
     summary:
-      'An independent Business Analysis case study for fictional Northstar Services. Fifteen artefacts trace enquiry ownership and customer-data requirements through process analysis, synthetic SQL checks and a working Salesforce Sales Enquiry demonstration. I tested three filtered views, representative assignment and the New-to-Contacted rule on six synthetic records. I also mapped website enquiry fields and ran two Postman mock checks covering a complete enquiry and a missing email. I then designed the proposed Salesforce handoff, including what the website should show when a save succeeds or fails. I sent a fictional enquiry from Postman to Salesforce and verified all four saved values on ENQ-0007. A second submission used a misspelled field name. I checked all seven saved records to confirm the rejection and verify the earlier enquiry remained intact. I also checked the customer-facing failure message on a separate practice form. I configured an optional Customer lookup and verified that Sales could find each confirmed enquiry on the correct Contact record. I also saved a phone enquiry while the caller’s identity was uncertain. Live website integration and separate-account permission checks remain open.',
+      'Northstar Services is a fictional business whose sales enquiries arrive through several channels, making it hard to see who owns a request or what a customer has asked for before. I mapped the enquiry process, defined ownership and customer-data requirements, checked sample data with SQL, and built a working Salesforce demo. Using Postman, I verified that Salesforce saved a valid enquiry and rejected an incorrectly mapped one. I also tested how sales can group repeat enquiries under one customer and keep a new request when the caller’s identity is uncertain. The case study includes 15 artefacts. Live website integration and separate-user permission testing are planned.',
     stages: [
       { name: 'Discovery & process foundation', state: 'done' },
       { name: 'Requirements engineering', state: 'done' },      
@@ -61,11 +61,11 @@ const featured = [
 'MVP Scope Definition',
 'Test Scenario Design',
 'Salesforce Developer Edition',
-'Custom Objects & User Lookups',
+'Salesforce Custom Objects & Lookup Relationships',
 'List Views & Formula Fields',
 'Functional Verification & Regression Checks',
-'Postman Mock API Testing',
-'Website Intake Field Mapping',
+'API Testing with Postman',
+'Website-to-Salesforce Field Mapping',
 'CRM Integration Design',
     ],
     latestArtefact: 'https://darbari-v.github.io/northstar-customer-360/15-customer-link-verification.html',
