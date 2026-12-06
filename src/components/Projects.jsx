@@ -24,7 +24,7 @@ const featured = [
     subtitle: 'Northstar Services · Independent BA case study · started October 2026',
     status: 'MVP V1 verified in development',
     summary:
-      'Northstar Services is a fictional business whose sales enquiries arrive through several channels, making it hard to see who owns a request or what a customer has asked for before. I mapped the enquiry process, defined ownership and customer-data requirements, checked sample data with SQL, and built a working Salesforce demo. Using Postman, I verified that Salesforce saved a valid enquiry and rejected an incorrectly mapped one. I also tested how sales can group repeat enquiries under one customer and keep a new request when the caller’s identity is uncertain. I matched a local form receipt to ENQ-0011 and checked that resending the form created no duplicate. I also tested manager assignment and rep access. Completing a quote task preserved the next callback on the enquiry. The manager could read that callback through a link, but it was absent from her Open Tasks. The case study now spans 22 artefacts. I imported three legacy enquiries and reconciled each saved record, preserving separate quotes for two and ten desks. I tracked both unresolved customer matches and verified that assigning an enquiry to a rep gave her ownership and access. A manager report exposed one unassigned enquiry already marked In Progress. In user acceptance testing, I traced one website receipt through assignment and verified the original quote request in the rep’s own session.',
+      'Northstar Services is a fictional business whose sales enquiries arrive through several channels, making it hard to see who owns a request or what a customer has asked for before. I mapped the enquiry process, defined ownership and customer-data requirements, checked sample data with SQL, and built a working Salesforce demo. Using Postman, I verified that Salesforce saved a valid enquiry and rejected an incorrectly mapped one. I also tested how sales can group repeat enquiries under one customer and keep a new request when the caller’s identity is uncertain. I matched a local form receipt to ENQ-0011 and checked that resending the form created no duplicate. I also tested manager assignment and rep access. Completing a quote task preserved the next callback on the enquiry. The manager could read that callback through a link, but it was absent from her Open Tasks. The case study now spans 23 artefacts. I imported three legacy enquiries and reconciled each saved record, preserving separate quotes for two and ten desks. I tracked both unresolved customer matches and verified that assigning an enquiry to a rep gave her ownership and access. A manager report exposed one unassigned enquiry already marked In Progress. In user acceptance testing, I traced one website receipt through assignment and verified the original quote request in the rep’s own session. I assessed a proposed mandatory Customer field and verified a manager view of 11 enquiries awaiting a match.',
     stages: [
       { name: 'Discovery & process foundation', state: 'done' },
       { name: 'Requirements engineering', state: 'done' },      
@@ -72,7 +72,7 @@ const featured = [
 'CRM Integration Design',
 'Record Access Testing',
     ],
-    latestArtefact: 'https://darbari-v.github.io/northstar-customer-360/22-enquiry-handover-uat.html',
+    latestArtefact: 'https://darbari-v.github.io/northstar-customer-360/23-customer-match-impact.html',
     link: 'https://darbari-v.github.io/northstar-customer-360/',
     source: 'https://github.com/Darbari-V/northstar-customer-360',
   },
@@ -177,7 +177,7 @@ function Projects(){
                             </a>
                             {f.latestArtefact && (
                                 <a className="btn btn-secondary" href={f.latestArtefact} target="_blank" rel="noreferrer">
-                                    Read Artefact 022 <span aria-hidden="true">↗</span>
+                                    Read Artefact 023 <span aria-hidden="true">↗</span>
                                 </a>
                             )}
                             <a className="btn btn-secondary" href={f.source} target="_blank" rel="noreferrer">
