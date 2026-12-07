@@ -33,39 +33,12 @@ const featured = [
       { name: 'Enquiry migration, customer matching and rep access', state: 'done' },
       { name: 'Manager reporting, acceptance testing and live demo', state: 'done' },
     ],
-    tools: [
-      'Business Problem Analysis',
-      'Stakeholder Analysis',
-      'Investigation Planning',
-      'As-Is / To-Be Mapping',
-      'Gap Analysis',
-      'Requirements Engineering',
-      'Business Rules',
-      'User Stories & Acceptance Criteria',
-      'Traceability & Change Impact Analysis',
-      'Logical Data Modelling',
-      'Data Dictionary',
-      'SQL (SQLite)',
-      'Data Quality Analysis',
-      'Data Reconciliation',
-      'Validation Rule Design & Configuration',
-'CRM Solution Design',
-'Salesforce Object Mapping (Proposed)',
-'CRM Relationship Design',
-'CRM Field Specification',
-'Validation Logic Design',
-'MVP Scope Definition',
-'Test Scenario Design',
-'Salesforce Developer Edition',
-'Salesforce Custom Objects & Lookup Relationships',
-'List Views & Formula Fields',
-'Functional Verification & Regression Checks',
-'API Testing with Postman',
-'Website-to-Salesforce Field Mapping',
-'CRM Integration Design',
-'Record Access Testing',
+    methodGroups: [
+      { area: 'Business analysis', items: ['Stakeholder analysis', 'As-Is/To-Be process mapping', 'Gap analysis'] },
+      { area: 'Requirements', items: ['User stories and acceptance criteria', 'Requirements traceability', 'Change impact analysis'] },
+      { area: 'Customer data', items: ['Logical data modelling', 'SQL (SQLite)', 'Data reconciliation'] },
+      { area: 'CRM and integration', items: ['Website-to-Salesforce field mapping', 'API testing with Postman', 'Record access testing'] },
     ],
-    latestArtefact: 'https://darbari-v.github.io/northstar-customer-360/26-case-study-closeout.html',
     link: 'https://darbari-v.github.io/northstar-customer-360/',
     source: 'https://github.com/Darbari-V/northstar-customer-360',
   },
@@ -157,22 +130,33 @@ function Projects(){
                             ))}
                         </ol>
 
-                        <p className="featured-label">Techniques used so far</p>
-                        <ul className="tag-list">
-                            {f.tools.map((t) => (
-                                <li className="tag" key={t}>{t}</li>
-                            ))}
-                        </ul>
+                        {f.methodGroups ? (
+                            <section aria-label="Methods and tools">
+                                <p className="featured-label">Methods and tools</p>
+                                {f.methodGroups.map(({ area, items }) => (
+                                    <div key={area}>
+                                        <p>{area}</p>
+                                        <ul className="tag-list" aria-label={area}>
+                                            {items.map((item) => <li className="tag" key={item}>{item}</li>)}
+                                        </ul>
+                                    </div>
+                                ))}
+                            </section>
+                        ) : (
+                            <>
+                                <p className="featured-label">Techniques used so far</p>
+                                <ul className="tag-list">
+                                    {f.tools.map((t) => (
+                                        <li className="tag" key={t}>{t}</li>
+                                    ))}
+                                </ul>
+                            </>
+                        )}
 
                         <div className="hero-actions featured-link">
                             <a className="btn btn-primary" href={f.link} target="_blank" rel="noreferrer">
                                 Read the case study <span aria-hidden="true">↗</span>
                             </a>
-                            {f.latestArtefact && (
-                                <a className="btn btn-secondary" href={f.latestArtefact} target="_blank" rel="noreferrer">
-                                    Read Artefact 026 <span aria-hidden="true">↗</span>
-                                </a>
-                            )}
                             <a className="btn btn-secondary" href={f.source} target="_blank" rel="noreferrer">
                                 Source on GitHub <span aria-hidden="true">↗</span>
                             </a>
