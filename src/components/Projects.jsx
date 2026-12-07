@@ -24,7 +24,7 @@ const featured = [
     subtitle: 'Northstar Services · Independent BA case study · started October 2026',
     status: 'Completed · 26 artefacts',
     summary:
-      'Northstar is a fictional services business where sales enquiries arrived through several channels and follow-ups were easy to miss. I mapped the enquiry process, defined requirements for capture and assignment, and built a Salesforce demo. I traced a website quote request into the assigned rep’s own Salesforce view and verified that the quantity, colour and product matched what the customer had asked for. A manager report also revealed an enquiry already marked In Progress with no rep assigned to follow up.',
+      'At Northstar, a fictional services business, enquiries came in through several channels, and it was easy to lose track of who was responsible for the next reply. I designed and tested a Salesforce workflow to capture each enquiry and assign it to a sales representative. In the demo, the assigned rep could see the customer’s original request for three blue visitor chairs. The sales manager’s report also showed an enquiry marked In Progress that still had no rep assigned.',
     stages: [
       { name: 'Business discovery and process mapping', state: 'done' },
       { name: 'Requirements and acceptance criteria', state: 'done' },
